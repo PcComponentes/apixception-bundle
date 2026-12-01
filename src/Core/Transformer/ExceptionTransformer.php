@@ -5,10 +5,10 @@ namespace PcComponentes\Apixception\Core\Transformer;
 
 abstract class ExceptionTransformer
 {
-    abstract public function transform(\Throwable $exception): array;
-
     final public function __construct()
     {
         // Disabled constructor
     }
+
+    abstract public function transform(\Throwable $exception): array;
 }

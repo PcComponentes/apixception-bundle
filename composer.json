@@ -18,9 +18,9 @@
   ],
   "require": {
     "php": "^8.3",
-    "symfony/framework-bundle": "^4.4|^5.0|^6.0|^7.0",
+    "symfony/framework-bundle": "^5.4|^6.4|^7.4|^8.1",
     "ext-json": "*",
-    "symfony/yaml": "^4.4|^5.0|^6.0|^7.0"
+    "symfony/yaml": "^5.4|^6.4|^7.4|^8.1"
   },
   "autoload": {
     "psr-4": {

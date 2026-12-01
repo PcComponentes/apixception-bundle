@@ -8,7 +8,6 @@ use Symfony\Component\HttpFoundation\JsonResponse;
 use Symfony\Component\HttpKernel\KernelEvents;
 use Symfony\Component\HttpKernel\Event\ExceptionEvent;
 
-
 class ApixceptionDispatcher implements EventSubscriberInterface
 {
     private array $subscribers;
