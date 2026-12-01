@@ -7,15 +7,11 @@ use PcComponentes\Apixception\Core\Transformer\ExceptionTransformer;
 
 final class ApixceptionSubscriber
 {
-    private string $exception;
-    private int $httpCode;
-    private ExceptionTransformer $transformer;
-
-    public function __construct(string $exception, int $httpCode, ExceptionTransformer $transformer)
-    {
-        $this->exception = $exception;
-        $this->httpCode = $httpCode;
-        $this->transformer = $transformer;
+    public function __construct(
+        private string $exception,
+        private int $httpCode,
+        private ExceptionTransformer $transformer,
+    ) {
     }
 
     public function exception(): string

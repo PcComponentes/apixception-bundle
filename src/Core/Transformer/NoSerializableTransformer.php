@@ -8,7 +8,7 @@ final class NoSerializableTransformer extends ExceptionTransformer
     public function transform(\Throwable $exception): array
     {
         return [
-            'exception' => \get_class($exception),
+            'exception' => $exception::class,
             'message' => $exception->getMessage(),
         ];
     }

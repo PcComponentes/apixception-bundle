@@ -17,21 +17,31 @@
     }
   ],
   "require": {
-    "php": "^7.4 | ^8.0",
-    "symfony/framework-bundle": "^4.4|^5.0|^6.0|^7.0",
-    "ext-json": "*"
+    "php": "^8.3",
+    "symfony/framework-bundle": "^5.4|^6.4|^7.4|^8.1",
+    "ext-json": "*",
+    "symfony/yaml": "^5.4|^6.4|^7.4|^8.1"
   },
   "autoload": {
     "psr-4": {
       "PcComponentes\\Apixception\\": "src/"
     }
   },
+  "autoload-dev": {
+    "psr-4": {
+      "PcComponentes\\Apixception\\Tests\\": "tests/"
+    }
+  },
   "require-dev": {
-    "pccomponentes/coding-standard": "^1.1"
+    "pccomponentes/coding-standard": "^3.3.5",
+    "phpro/grumphp-shim": "^2.27.2",
+    "phpstan/phpstan": "^2.3.7",
+    "phpunit/phpunit": "^12.5.45|^13.4.8"
   },
   "config": {
     "allow-plugins": {
-      "dealerdirect/phpcodesniffer-composer-installer": true
+      "dealerdirect/phpcodesniffer-composer-installer": true,
+      "phpro/grumphp-shim": true
     }
   }
 }

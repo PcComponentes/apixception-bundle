@@ -1,7 +1,7 @@
 # Pccomponentes Apixception bundle
 
 El objetivo de esta librería es ofrecer una pequeña ayuda al programador a la hora de renderizar las excepciones que llegan al controlador, como respuestas del API.
-Está integrado usando el evento `Kernel.exception` del Kernel de Symfony Framework v4.
+Se integra con Symfony mediante el evento `kernel.exception`.
 Las respuestas serán en formato JSON (`Symfony\Component\HttpFoundation\JsonResponse`).
 
 ## Instalación
