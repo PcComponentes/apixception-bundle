@@ -27,12 +27,21 @@
       "PcComponentes\\Apixception\\": "src/"
     }
   },
+  "autoload-dev": {
+    "psr-4": {
+      "PcComponentes\\Apixception\\Tests\\": "tests/"
+    }
+  },
   "require-dev": {
-    "pccomponentes/coding-standard": "^3.3.5"
+    "pccomponentes/coding-standard": "^3.3.5",
+    "phpro/grumphp-shim": "^2.27.2",
+    "phpstan/phpstan": "^2.3.7",
+    "phpunit/phpunit": "^12.5.45|^13.4.8"
   },
   "config": {
     "allow-plugins": {
-      "dealerdirect/phpcodesniffer-composer-installer": true
+      "dealerdirect/phpcodesniffer-composer-installer": true,
+      "phpro/grumphp-shim": true
     }
   }
 }
